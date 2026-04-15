@@ -1,0 +1,1 @@
+(function(){function _0xfa58ee(name){return `Hello,${name}`}console.log(_0xfa58ee("Vaibhav"));})()

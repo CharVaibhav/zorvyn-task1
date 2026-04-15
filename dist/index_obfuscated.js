@@ -1,0 +1,1 @@
+(function(){function _0x51d907(name){return `Hello,${name}`}console.log(_0x51d907("Vaibhav"));})()
